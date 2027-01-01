@@ -13,3 +13,5 @@ A lightweight, browser-based motion-controlled badminton game inspired by Ninten
 **Just open the HTML file in your browser, enable your webcam, and start playing!**
 
 Author: Bill and GPT6.3
+
+![Uploading ScreenShot_2027-01-01_113949_936.png…]()
