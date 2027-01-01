@@ -14,4 +14,5 @@ A lightweight, browser-based motion-controlled badminton game inspired by Ninten
 
 Author: Bill and GPT6.3
 
-![Uploading ScreenShot_2027-01-01_113949_936.png…]()
+<img width="1824" height="805" alt="ScreenShot_2027-01-01_113949_936" src="https://github.com/user-attachments/assets/259cbeb3-c6de-475f-b904-1188753dc4bb" />
+
